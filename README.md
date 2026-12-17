@@ -43,7 +43,7 @@ Sensor thresholds were calibrated to account for ambient lighting variations and
 
 ## Project Demonstration
 
-**[Watch the Smart Rover Demonstration on YouTube]([https://youtu.be/G4l3rR3TdY0])**
+**[Watch the Smart Rover Demonstration on YouTube](https://youtu.be/G4l3rR3TdY0)**
 
 The demonstration illustrates the rover's movement and optical-triggered control behavior.
 
@@ -54,4 +54,3 @@ Arduino Uno · C++ · L293D H-Bridge · LDR Photoresistors · IR Sensors · PWM 
 ## Future Improvements
 
 Potential improvements include more robust sensor calibration, additional obstacle-detection functionality, and expanded autonomous navigation capabilities.
-
