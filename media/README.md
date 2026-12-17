@@ -9,7 +9,7 @@ emergency-braking system.
 
 ## Hardware Design and Circuit Architecture
 
-![Smart Rover Breadboard Wiring Diagram](media/SmartRoverCircuitDiagram.png)
+![Smart Rover Breadboard Wiring Diagram](./media/SmartRoverCircuitDiagram.png)
 
 The wiring diagram documents the Arduino Uno, L293D
 motor driver, IR receiver, photoresistor sensing circuit,
