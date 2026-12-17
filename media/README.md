@@ -1,7 +1,7 @@
 
 ## Project Overview
 
-![Completed Optically Triggered Smart Rover](media/UpCloseRoverShot.jpeg)
+![Optically Triggered Smart Rover Shown](media/UpCloseRoverShot.jpeg)
 
 The Optically Triggered Smart Rover combines Arduino-based
 motor control, infrared remote navigation, and an optical
