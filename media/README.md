@@ -9,7 +9,7 @@ emergency-braking system.
 
 ## Hardware Design and Circuit Architecture
 
-![Smart Rover Circuit Diagram](/optically-triggered-smart-rover/blob/main/media/SmartRoverCircuitDiagram.png)
+![Smart Rover Circuit Diagram](https://github.com/trivic333/optically-triggered-smart-rover/blob/main/media/SmartRoverCircuitDiagram.png)
 
 The wiring diagram documents the Arduino Uno, L293D
 motor driver, IR receiver, photoresistor sensing circuit,
